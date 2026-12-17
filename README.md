@@ -13,7 +13,7 @@
 
 ## About Me
 
-Software Developer focused on backend engineering, scalable systems, and event-driven architectures. Currently studying Internet Systems at IFSUL, with a strong foundation in **OOP, SOLID, and Clean Architecture**. Passionate about turning complex business requirements into high-performance, production-ready code.
+Software Developer and QA Engineer focused on backend engineering, scalable systems, and event-driven architectures. Currently studying Internet Systems at IFSUL. Passionate about turning complex business requirements into reliable, high-performance, and production-ready code through clean design and automated quality practices
 
 
 ## Tech Stack & Tools  
